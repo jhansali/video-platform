@@ -1,0 +1,9 @@
+**/__pycache__/
+**/.pytest_cache/
+**/.venv/
+node_modules/
+.next/
+dist/
+.env
+storage/hls/*
+!storage/hls/.gitkeep
